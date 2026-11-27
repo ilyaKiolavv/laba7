@@ -1,0 +1,22 @@
+{
+  "name": "laba7-movie-routes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "oxlint src"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "^7.9.6"
+  },
+  "devDependencies": {
+    "vite": "^6.1.2",
+    "@vitejs/plugin-react": "^4.7.0",
+    "oxlint": "^1.90.0"
+  }
+}
